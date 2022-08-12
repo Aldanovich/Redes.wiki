@@ -13,4 +13,5 @@
  . https://blog.orange.es/consejos-y-trucos/tipos-de-cable-ethernet/
  . https://www.cablesyredes.com/articulos-blog/gestion-cables-rack-servidores/
  . https://www.whistleout.com.mx
+ . https://www.profesionalreview.com/redes/
 
