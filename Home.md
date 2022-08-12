@@ -8,3 +8,9 @@
 5) Smartphone: Es un teléfono móvil o celular que funciona mediante un sistema operativo móvil (OS) y funciona como un computador pequeño. Además de estas funciones cuentan con reproductores multimedia, cámaras digitales, videocámaras y navegación GPS.
 6) Laptop: Es un equipo personal que puede ser transportado fácilmente. Están diseñados para soportar software y archivos igual de robustos que los que utiliza un computador de mesa. Su diseño permite además de ocupar poco espacio mejorar ciertos componentes que vienen por defecto.
 7) Computador de mesa: Un computador de mesa es un ordenador fijo diseñado y fabricado para ser instalado en una ubicación estática. Por lo general suelen ser de uso doméstico y sus tareas van relacionadas al entretenimiento y tareas domésticas.
+
+## Referencias
+ . https://blog.orange.es/consejos-y-trucos/tipos-de-cable-ethernet/
+ . https://www.cablesyredes.com/articulos-blog/gestion-cables-rack-servidores/
+ . https://www.whistleout.com.mx
+
